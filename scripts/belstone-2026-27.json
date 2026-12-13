@@ -8,7 +8,7 @@
     "division": "Division One",
     "step": 6,
     "season": "2026-27",
-    "source": "footballwebpages.co.uk + belstonefc.com, read from the public pages 14 Oct 2026 (results to 10 Oct)",
+    "source": "footballwebpages.co.uk + belstonefc.com, read from the public pages 13 Dec 2026 (results to 12 Dec)",
     "officials": [
       {
         "name": "Aaron Lincoln",
@@ -331,77 +331,198 @@
       "venue": "A",
       "opponent": "Staines & Lammas (Middlesex)",
       "competition": "Combined Counties Div 1",
-      "kickoff": "3pm"
+      "goals_for": 0,
+      "goals_against": 2,
+      "ht_for": 0,
+      "ht_against": 1,
+      "attendance": 41,
+      "scorers": []
     },
     {
       "date": "2026-10-20",
       "venue": "A",
       "opponent": "Langley",
       "competition": "Combined Counties Div 1",
-      "kickoff": "7.45pm"
+      "goals_for": 4,
+      "goals_against": 0,
+      "ht_for": 3,
+      "ht_against": 0,
+      "attendance": 67,
+      "scorers": [
+        "Lewis Thomas",
+        "Ajayi",
+        "Gavin",
+        "McNally"
+      ]
+    },
+    {
+      "date": "2026-10-24",
+      "venue": "H",
+      "opponent": "Berks County",
+      "competition": "Combined Counties Div 1",
+      "goals_for": 1,
+      "goals_against": 3,
+      "ht_for": 0,
+      "ht_against": 2,
+      "attendance": 51,
+      "scorers": [
+        "Akem-che (og)"
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "venue": "H",
+      "opponent": "Bovingdon",
+      "competition": "Herts Cup 2",
+      "goals_for": 2,
+      "goals_against": 2,
+      "ht_for": 1,
+      "ht_against": 1,
+      "attendance": null,
+      "scorers": [
+        "Joaquim",
+        "Smith (og)"
+      ]
     },
     {
       "date": "2026-10-31",
       "venue": "H",
       "opponent": "Wisbech Town",
       "competition": "FA Vase 2",
-      "kickoff": "3pm"
+      "goals_for": 4,
+      "goals_against": 2,
+      "ht_for": 2,
+      "ht_against": 1,
+      "attendance": 189,
+      "scorers": [
+        "Lewis Thomas",
+        "Mcnally (2, 1 pen)",
+        "Akinbulumo"
+      ]
     },
     {
       "date": "2026-11-07",
       "venue": "H",
       "opponent": "Molesey",
       "competition": "Combined Counties Div 1",
-      "kickoff": "3pm"
+      "goals_for": 5,
+      "goals_against": 3,
+      "ht_for": 1,
+      "ht_against": 1,
+      "attendance": 42,
+      "scorers": [
+        "Tomkins",
+        "Allen",
+        "Akinbulumo",
+        "Lewis Thomas",
+        "Agyeman-Duah"
+      ]
     },
     {
       "date": "2026-11-14",
       "venue": "A",
       "opponent": "Colliers Wood United",
       "competition": "Combined Counties Div 1",
-      "kickoff": "3pm"
+      "goals_for": 0,
+      "goals_against": 1,
+      "ht_for": 0,
+      "ht_against": 0,
+      "attendance": 43,
+      "scorers": []
     },
     {
       "date": "2026-11-17",
       "venue": "A",
       "opponent": "Oxhey Jets",
       "competition": "CCL Div One Challenge Cup 2",
-      "kickoff": "7.30pm"
+      "goals_for": 1,
+      "goals_against": 3,
+      "ht_for": 0,
+      "ht_against": 2,
+      "attendance": null,
+      "scorers": [
+        "Joaquim"
+      ]
     },
     {
       "date": "2026-11-21",
       "venue": "H",
       "opponent": "Woodley United",
       "competition": "Combined Counties Div 1",
-      "kickoff": "3pm"
+      "goals_for": 6,
+      "goals_against": 0,
+      "ht_for": 2,
+      "ht_against": 0,
+      "attendance": 44,
+      "scorers": [
+        "Gilmas",
+        "Mcnally",
+        "Gavin",
+        "Dougan",
+        "Joaquim",
+        "Allen"
+      ]
     },
     {
       "date": "2026-11-24",
       "venue": "H",
       "opponent": "Shepherd's Bush",
       "competition": "Combined Counties Div 1",
-      "kickoff": "7.45pm"
+      "goals_for": 5,
+      "goals_against": 0,
+      "ht_for": 1,
+      "ht_against": 0,
+      "attendance": 48,
+      "scorers": [
+        "Mcnally (pen)",
+        "Allen",
+        "Dougan",
+        "Gavin",
+        "Griffin"
+      ]
     },
     {
       "date": "2026-11-28",
-      "venue": "A",
-      "opponent": "FC Deportivo Galicia",
-      "competition": "Combined Counties Div 1",
-      "kickoff": "3pm"
+      "venue": "H",
+      "opponent": "Colney Heath",
+      "competition": "FA Vase 3",
+      "goals_for": 3,
+      "goals_against": 2,
+      "ht_for": 1,
+      "ht_against": 1,
+      "attendance": 203,
+      "scorers": [
+        "Allen (2)",
+        "Lewis Thomas"
+      ]
     },
     {
       "date": "2026-12-05",
       "venue": "A",
       "opponent": "Oxhey Jets",
       "competition": "Combined Counties Div 1",
-      "kickoff": "3pm"
+      "goals_for": 1,
+      "goals_against": 4,
+      "ht_for": 1,
+      "ht_against": 1,
+      "attendance": 52,
+      "scorers": [
+        "Tomkins"
+      ]
     },
     {
       "date": "2026-12-12",
       "venue": "H",
       "opponent": "Brook House",
       "competition": "Combined Counties Div 1",
-      "kickoff": "3pm"
+      "goals_for": 1,
+      "goals_against": 3,
+      "ht_for": 0,
+      "ht_against": 0,
+      "attendance": 42,
+      "scorers": [
+        "Forde (og)"
+      ]
     },
     {
       "date": "2026-12-19",
@@ -415,7 +536,7 @@
       "venue": "H",
       "opponent": "Eagles Land Benfica",
       "competition": "Combined Counties Div 1",
-      "kickoff": "11.30am"
+      "kickoff": "1pm"
     },
     {
       "date": "2027-01-05",
@@ -423,6 +544,13 @@
       "opponent": "Shepherd's Bush",
       "competition": "Combined Counties Div 1",
       "kickoff": "7.45pm"
+    },
+    {
+      "date": "2027-01-09",
+      "venue": "A",
+      "opponent": "Larkfield & New Hythe",
+      "competition": "FA Vase 4",
+      "kickoff": "3pm"
     },
     {
       "date": "2027-01-16",
@@ -446,6 +574,13 @@
       "kickoff": "3pm"
     },
     {
+      "date": "2027-02-02",
+      "venue": "A",
+      "opponent": "FC Deportivo Galicia",
+      "competition": "Combined Counties Div 1",
+      "kickoff": "7.45pm"
+    },
+    {
       "date": "2027-02-06",
       "venue": "H",
       "opponent": "London Samurai Rovers",
@@ -460,7 +595,7 @@
       "kickoff": "3pm"
     },
     {
-      "date": "2027-02-20",
+      "date": "2027-02-27",
       "venue": "H",
       "opponent": "Bovingdon",
       "competition": "Combined Counties Div 1",
@@ -521,596 +656,620 @@
       "position": 1,
       "team": "Brook House",
       "home": {
-        "p": 10,
-        "w": 8,
+        "p": 14,
+        "w": 12,
         "d": 2,
         "l": 0
       },
       "away": {
-        "p": 7,
-        "w": 3,
-        "d": 2,
-        "l": 2
+        "p": 13,
+        "w": 7,
+        "d": 3,
+        "l": 3
       },
-      "played": 17,
-      "won": 11,
-      "drawn": 4,
-      "lost": 2,
-      "gf": 41,
-      "ga": 22,
-      "gd": 19,
-      "points": 37
+      "played": 27,
+      "won": 19,
+      "drawn": 5,
+      "lost": 3,
+      "gf": 76,
+      "ga": 33,
+      "gd": 43,
+      "points": 62
     },
     {
       "position": 2,
-      "team": "PFC Victoria London",
+      "team": "Wembley",
       "home": {
-        "p": 9,
-        "w": 6,
+        "p": 14,
+        "w": 9,
         "d": 2,
-        "l": 1
+        "l": 3
       },
       "away": {
-        "p": 9,
-        "w": 4,
-        "d": 3,
-        "l": 2
+        "p": 12,
+        "w": 7,
+        "d": 2,
+        "l": 3
       },
-      "played": 18,
-      "won": 10,
-      "drawn": 5,
-      "lost": 3,
-      "gf": 51,
-      "ga": 22,
-      "gd": 29,
-      "points": 35
+      "played": 26,
+      "won": 16,
+      "drawn": 4,
+      "lost": 6,
+      "gf": 69,
+      "ga": 38,
+      "gd": 31,
+      "points": 52
     },
     {
       "position": 3,
-      "team": "Westside",
+      "team": "Colliers Wood United",
       "home": {
-        "p": 8,
-        "w": 6,
-        "d": 2,
-        "l": 0
+        "p": 13,
+        "w": 11,
+        "d": 1,
+        "l": 1
       },
       "away": {
-        "p": 8,
+        "p": 10,
         "w": 4,
-        "d": 1,
-        "l": 3
+        "d": 4,
+        "l": 2
       },
-      "played": 16,
-      "won": 10,
-      "drawn": 3,
+      "played": 23,
+      "won": 15,
+      "drawn": 5,
       "lost": 3,
-      "gf": 46,
-      "ga": 18,
-      "gd": 28,
-      "points": 33
+      "gf": 56,
+      "ga": 26,
+      "gd": 30,
+      "points": 50
     },
     {
       "position": 4,
-      "team": "Langley",
+      "team": "Westside",
       "home": {
-        "p": 9,
-        "w": 7,
-        "d": 1,
+        "p": 12,
+        "w": 8,
+        "d": 3,
         "l": 1
       },
       "away": {
-        "p": 7,
-        "w": 3,
+        "p": 12,
+        "w": 6,
         "d": 2,
-        "l": 2
+        "l": 4
       },
-      "played": 16,
-      "won": 10,
-      "drawn": 3,
-      "lost": 3,
-      "gf": 44,
-      "ga": 25,
-      "gd": 19,
-      "points": 33
+      "played": 24,
+      "won": 14,
+      "drawn": 5,
+      "lost": 5,
+      "gf": 59,
+      "ga": 29,
+      "gd": 30,
+      "points": 47
     },
     {
       "position": 5,
-      "team": "Wembley",
+      "team": "London Samurai Rovers",
       "home": {
-        "p": 9,
-        "w": 5,
-        "d": 2,
-        "l": 2
+        "p": 10,
+        "w": 7,
+        "d": 0,
+        "l": 3
       },
       "away": {
-        "p": 8,
-        "w": 5,
-        "d": 1,
+        "p": 14,
+        "w": 7,
+        "d": 5,
         "l": 2
       },
-      "played": 17,
-      "won": 10,
-      "drawn": 3,
-      "lost": 4,
-      "gf": 43,
-      "ga": 24,
-      "gd": 19,
-      "points": 33
+      "played": 24,
+      "won": 14,
+      "drawn": 5,
+      "lost": 5,
+      "gf": 66,
+      "ga": 37,
+      "gd": 29,
+      "points": 47
     },
     {
       "position": 6,
-      "team": "Colliers Wood United",
+      "team": "PFC Victoria London",
       "home": {
-        "p": 9,
+        "p": 13,
         "w": 7,
-        "d": 1,
-        "l": 1
+        "d": 3,
+        "l": 3
       },
       "away": {
-        "p": 6,
-        "w": 2,
-        "d": 2,
-        "l": 2
+        "p": 12,
+        "w": 6,
+        "d": 3,
+        "l": 3
       },
-      "played": 15,
-      "won": 9,
-      "drawn": 3,
-      "lost": 3,
-      "gf": 34,
-      "ga": 20,
-      "gd": 14,
-      "points": 30
+      "played": 25,
+      "won": 13,
+      "drawn": 6,
+      "lost": 6,
+      "gf": 65,
+      "ga": 35,
+      "gd": 30,
+      "points": 45
     },
     {
       "position": 7,
-      "team": "Bovingdon",
+      "team": "Langley",
       "home": {
-        "p": 10,
-        "w": 4,
-        "d": 5,
-        "l": 1
-      },
-      "away": {
-        "p": 7,
-        "w": 4,
-        "d": 1,
+        "p": 14,
+        "w": 9,
+        "d": 3,
         "l": 2
       },
-      "played": 17,
-      "won": 8,
-      "drawn": 6,
-      "lost": 3,
-      "gf": 29,
-      "ga": 23,
-      "gd": 6,
-      "points": 30
+      "away": {
+        "p": 12,
+        "w": 4,
+        "d": 2,
+        "l": 6
+      },
+      "played": 26,
+      "won": 13,
+      "drawn": 5,
+      "lost": 8,
+      "gf": 61,
+      "ga": 48,
+      "gd": 13,
+      "points": 44
     },
     {
       "position": 8,
-      "team": "Holmer Green",
+      "team": "Berks County",
       "home": {
         "p": 10,
-        "w": 6,
-        "d": 2,
-        "l": 2
-      },
-      "away": {
-        "p": 7,
-        "w": 2,
+        "w": 5,
         "d": 2,
         "l": 3
       },
-      "played": 17,
-      "won": 8,
-      "drawn": 4,
-      "lost": 5,
-      "gf": 36,
-      "ga": 24,
-      "gd": 12,
-      "points": 28
+      "away": {
+        "p": 16,
+        "w": 7,
+        "d": 4,
+        "l": 5
+      },
+      "played": 26,
+      "won": 12,
+      "drawn": 6,
+      "lost": 8,
+      "gf": 64,
+      "ga": 44,
+      "gd": 20,
+      "points": 42
     },
     {
       "position": 9,
-      "team": "Belstone",
+      "team": "Holmer Green",
       "home": {
-        "p": 7,
-        "w": 6,
-        "d": 1,
-        "l": 0
-      },
-      "away": {
-        "p": 8,
-        "w": 2,
+        "p": 13,
+        "w": 8,
         "d": 2,
-        "l": 4
-      },
-      "played": 15,
-      "won": 8,
-      "drawn": 3,
-      "lost": 4,
-      "gf": 32,
-      "ga": 18,
-      "gd": 14,
-      "points": 27
-    },
-    {
-      "position": 10,
-      "team": "London Samurai Rovers",
-      "home": {
-        "p": 6,
-        "w": 4,
-        "d": 0,
-        "l": 2
-      },
-      "away": {
-        "p": 9,
-        "w": 3,
-        "d": 4,
-        "l": 2
-      },
-      "played": 15,
-      "won": 7,
-      "drawn": 4,
-      "lost": 4,
-      "gf": 37,
-      "ga": 24,
-      "gd": 13,
-      "points": 25
-    },
-    {
-      "position": 11,
-      "team": "Molesey",
-      "home": {
-        "p": 10,
-        "w": 6,
-        "d": 2,
-        "l": 2
-      },
-      "away": {
-        "p": 8,
-        "w": 1,
-        "d": 2,
-        "l": 5
-      },
-      "played": 18,
-      "won": 7,
-      "drawn": 4,
-      "lost": 7,
-      "gf": 36,
-      "ga": 38,
-      "gd": -2,
-      "points": 25
-    },
-    {
-      "position": 12,
-      "team": "Berks County",
-      "home": {
-        "p": 5,
-        "w": 3,
-        "d": 0,
-        "l": 2
-      },
-      "away": {
-        "p": 11,
-        "w": 4,
-        "d": 3,
-        "l": 4
-      },
-      "played": 16,
-      "won": 7,
-      "drawn": 3,
-      "lost": 6,
-      "gf": 38,
-      "ga": 24,
-      "gd": 14,
-      "points": 24
-    },
-    {
-      "position": 13,
-      "team": "Staines & Lammas (Middlesex)",
-      "home": {
-        "p": 9,
-        "w": 1,
-        "d": 4,
-        "l": 4
-      },
-      "away": {
-        "p": 9,
-        "w": 3,
-        "d": 4,
-        "l": 2
-      },
-      "played": 18,
-      "won": 4,
-      "drawn": 8,
-      "lost": 6,
-      "gf": 32,
-      "ga": 31,
-      "gd": 1,
-      "points": 20
-    },
-    {
-      "position": 14,
-      "team": "Spelthorne Sports",
-      "home": {
-        "p": 11,
-        "w": 5,
-        "d": 4,
-        "l": 2
-      },
-      "away": {
-        "p": 6,
-        "w": 0,
-        "d": 1,
-        "l": 5
-      },
-      "played": 17,
-      "won": 5,
-      "drawn": 5,
-      "lost": 7,
-      "gf": 20,
-      "ga": 28,
-      "gd": -8,
-      "points": 20
-    },
-    {
-      "position": 15,
-      "team": "Maidenhead Town",
-      "home": {
-        "p": 8,
-        "w": 2,
-        "d": 3,
         "l": 3
       },
       "away": {
-        "p": 9,
-        "w": 3,
-        "d": 1,
-        "l": 5
+        "p": 11,
+        "w": 4,
+        "d": 3,
+        "l": 4
       },
-      "played": 17,
-      "won": 5,
-      "drawn": 4,
-      "lost": 8,
-      "gf": 35,
-      "ga": 48,
-      "gd": -13,
-      "points": 19
+      "played": 24,
+      "won": 12,
+      "drawn": 5,
+      "lost": 7,
+      "gf": 49,
+      "ga": 30,
+      "gd": 19,
+      "points": 41
     },
     {
-      "position": 16,
-      "team": "Oxhey Jets",
+      "position": 10,
+      "team": "Bovingdon",
       "home": {
-        "p": 9,
+        "p": 12,
+        "w": 4,
+        "d": 6,
+        "l": 2
+      },
+      "away": {
+        "p": 11,
+        "w": 7,
+        "d": 1,
+        "l": 3
+      },
+      "played": 23,
+      "won": 11,
+      "drawn": 7,
+      "lost": 5,
+      "gf": 41,
+      "ga": 36,
+      "gd": 5,
+      "points": 40
+    },
+    {
+      "position": 11,
+      "team": "Belstone",
+      "home": {
+        "p": 12,
+        "w": 9,
+        "d": 1,
+        "l": 2
+      },
+      "away": {
+        "p": 12,
         "w": 3,
+        "d": 2,
+        "l": 7
+      },
+      "played": 24,
+      "won": 12,
+      "drawn": 3,
+      "lost": 9,
+      "gf": 55,
+      "ga": 34,
+      "gd": 21,
+      "points": 39
+    },
+    {
+      "position": 12,
+      "team": "Molesey",
+      "home": {
+        "p": 14,
+        "w": 8,
         "d": 2,
         "l": 4
       },
       "away": {
-        "p": 8,
-        "w": 2,
+        "p": 13,
+        "w": 3,
         "d": 2,
+        "l": 8
+      },
+      "played": 27,
+      "won": 11,
+      "drawn": 4,
+      "lost": 12,
+      "gf": 58,
+      "ga": 57,
+      "gd": 1,
+      "points": 37
+    },
+    {
+      "position": 13,
+      "team": "Maidenhead Town",
+      "home": {
+        "p": 14,
+        "w": 6,
+        "d": 5,
+        "l": 3
+      },
+      "away": {
+        "p": 12,
+        "w": 4,
+        "d": 1,
+        "l": 7
+      },
+      "played": 26,
+      "won": 10,
+      "drawn": 6,
+      "lost": 10,
+      "gf": 53,
+      "ga": 64,
+      "gd": -11,
+      "points": 36
+    },
+    {
+      "position": 14,
+      "team": "Oxhey Jets",
+      "home": {
+        "p": 14,
+        "w": 6,
+        "d": 2,
+        "l": 6
+      },
+      "away": {
+        "p": 10,
+        "w": 3,
+        "d": 2,
+        "l": 5
+      },
+      "played": 24,
+      "won": 9,
+      "drawn": 4,
+      "lost": 11,
+      "gf": 38,
+      "ga": 48,
+      "gd": -10,
+      "points": 31
+    },
+    {
+      "position": 15,
+      "team": "Staines & Lammas (Middlesex)",
+      "home": {
+        "p": 13,
+        "w": 3,
+        "d": 4,
+        "l": 6
+      },
+      "away": {
+        "p": 12,
+        "w": 4,
+        "d": 4,
         "l": 4
       },
-      "played": 17,
-      "won": 5,
-      "drawn": 4,
-      "lost": 8,
-      "gf": 25,
-      "ga": 39,
-      "gd": -14,
-      "points": 19
+      "played": 25,
+      "won": 7,
+      "drawn": 8,
+      "lost": 10,
+      "gf": 42,
+      "ga": 47,
+      "gd": -5,
+      "points": 29
+    },
+    {
+      "position": 16,
+      "team": "Spelthorne Sports",
+      "home": {
+        "p": 15,
+        "w": 6,
+        "d": 4,
+        "l": 5
+      },
+      "away": {
+        "p": 11,
+        "w": 1,
+        "d": 1,
+        "l": 9
+      },
+      "played": 26,
+      "won": 7,
+      "drawn": 5,
+      "lost": 14,
+      "gf": 29,
+      "ga": 50,
+      "gd": -21,
+      "points": 26
     },
     {
       "position": 17,
       "team": "Edgware & Kingsbury",
       "home": {
-        "p": 7,
-        "w": 2,
-        "d": 1,
-        "l": 4
+        "p": 13,
+        "w": 3,
+        "d": 2,
+        "l": 8
       },
       "away": {
-        "p": 9,
-        "w": 2,
-        "d": 1,
-        "l": 6
+        "p": 13,
+        "w": 3,
+        "d": 2,
+        "l": 8
       },
-      "played": 16,
-      "won": 4,
-      "drawn": 2,
-      "lost": 10,
-      "gf": 24,
-      "ga": 46,
-      "gd": -22,
-      "points": 14
+      "played": 26,
+      "won": 6,
+      "drawn": 4,
+      "lost": 16,
+      "gf": 35,
+      "ga": 63,
+      "gd": -28,
+      "points": 22
     },
     {
       "position": 18,
       "team": "Eagles Land Benfica",
       "home": {
-        "p": 6,
-        "w": 0,
-        "d": 4,
-        "l": 2
+        "p": 10,
+        "w": 1,
+        "d": 5,
+        "l": 4
       },
       "away": {
-        "p": 8,
-        "w": 2,
-        "d": 1,
-        "l": 5
+        "p": 14,
+        "w": 3,
+        "d": 3,
+        "l": 8
       },
-      "played": 14,
-      "won": 2,
-      "drawn": 5,
-      "lost": 7,
-      "gf": 18,
-      "ga": 37,
-      "gd": -19,
-      "points": 11
+      "played": 24,
+      "won": 4,
+      "drawn": 8,
+      "lost": 12,
+      "gf": 37,
+      "ga": 61,
+      "gd": -24,
+      "points": 20
     },
     {
       "position": 19,
       "team": "Woodley United",
       "home": {
-        "p": 6,
-        "w": 1,
+        "p": 10,
+        "w": 2,
         "d": 3,
-        "l": 2
-      },
-      "away": {
-        "p": 9,
-        "w": 1,
-        "d": 1,
-        "l": 7
-      },
-      "played": 15,
-      "won": 2,
-      "drawn": 4,
-      "lost": 9,
-      "gf": 15,
-      "ga": 37,
-      "gd": -22,
-      "points": 10
-    },
-    {
-      "position": 20,
-      "team": "Spartans Youth",
-      "home": {
-        "p": 6,
-        "w": 1,
-        "d": 0,
         "l": 5
       },
       "away": {
-        "p": 9,
-        "w": 1,
-        "d": 2,
-        "l": 6
+        "p": 13,
+        "w": 3,
+        "d": 1,
+        "l": 9
       },
-      "played": 15,
-      "won": 2,
-      "drawn": 2,
-      "lost": 11,
-      "gf": 18,
-      "ga": 39,
-      "gd": -21,
-      "points": 8
+      "played": 23,
+      "won": 5,
+      "drawn": 4,
+      "lost": 14,
+      "gf": 29,
+      "ga": 61,
+      "gd": -32,
+      "points": 19
+    },
+    {
+      "position": 20,
+      "team": "FC Deportivo Galicia",
+      "home": {
+        "p": 11,
+        "w": 2,
+        "d": 2,
+        "l": 7
+      },
+      "away": {
+        "p": 14,
+        "w": 1,
+        "d": 5,
+        "l": 8
+      },
+      "played": 25,
+      "won": 3,
+      "drawn": 7,
+      "lost": 15,
+      "gf": 36,
+      "ga": 60,
+      "gd": -24,
+      "points": 16
     },
     {
       "position": 21,
-      "team": "FC Deportivo Galicia",
+      "team": "Spartans Youth",
       "home": {
-        "p": 7,
+        "p": 11,
         "w": 1,
-        "d": 0,
-        "l": 6
+        "d": 1,
+        "l": 9
       },
       "away": {
-        "p": 7,
-        "w": 0,
-        "d": 3,
-        "l": 4
+        "p": 14,
+        "w": 3,
+        "d": 2,
+        "l": 9
       },
-      "played": 14,
-      "won": 1,
+      "played": 25,
+      "won": 4,
       "drawn": 3,
-      "lost": 10,
-      "gf": 16,
-      "ga": 34,
-      "gd": -18,
-      "points": 6
+      "lost": 18,
+      "gf": 31,
+      "ga": 68,
+      "gd": -37,
+      "points": 15
     },
     {
       "position": 22,
       "team": "Shepherd's Bush",
       "home": {
-        "p": 7,
-        "w": 2,
+        "p": 13,
+        "w": 3,
         "d": 0,
-        "l": 5
+        "l": 10
       },
       "away": {
-        "p": 9,
+        "p": 14,
         "w": 0,
-        "d": 0,
-        "l": 9
+        "d": 1,
+        "l": 13
       },
-      "played": 16,
-      "won": 2,
-      "drawn": 0,
-      "lost": 14,
-      "gf": 19,
-      "ga": 68,
-      "gd": -49,
-      "points": 6
+      "played": 27,
+      "won": 3,
+      "drawn": 1,
+      "lost": 23,
+      "gf": 29,
+      "ga": 109,
+      "gd": -80,
+      "points": 10
     }
   ],
-  "table_as_of": "2026-10-10",
+  "table_as_of": "2026-12-12",
   "appearances": [
     {
       "name": "Oliver Gilmas",
-      "appearances": 18
-    },
-    {
-      "name": "Daniel Flynn",
-      "appearances": 17
-    },
-    {
-      "name": "Joshua Gavin",
-      "appearances": 17
-    },
-    {
-      "name": "Aram Sarkissian",
-      "appearances": 17
+      "appearances": 30
     },
     {
       "name": "Aarush Yogarajan",
-      "appearances": 17
+      "appearances": 27
     },
     {
-      "name": "Jan Desai",
-      "appearances": 15
+      "name": "Joshua Gavin",
+      "appearances": 26
+    },
+    {
+      "name": "Aram Sarkissian",
+      "appearances": 26
     },
     {
       "name": "Ibrahim Camara",
-      "appearances": 14
-    },
-    {
-      "name": "James Kimber",
-      "appearances": 14
-    },
-    {
-      "name": "Eyituayo Akinbulumo",
-      "appearances": 13
-    },
-    {
-      "name": "Kayden Mandangu-Makangu",
-      "appearances": 13
+      "appearances": 25
     },
     {
       "name": "Craige Tomkins",
-      "appearances": 13
+      "appearances": 24
+    },
+    {
+      "name": "Eyituayo Akinbulumo",
+      "appearances": 22
     },
     {
       "name": "Jordan Mcnally",
-      "appearances": 12
+      "appearances": 22
     },
     {
-      "name": "Mitchel Swain",
-      "appearances": 11
+      "name": "James Kimber",
+      "appearances": 19
+    },
+    {
+      "name": "Daniel Flynn",
+      "appearances": 18
     },
     {
       "name": "Kushan Lewis Thomas",
-      "appearances": 8
+      "appearances": 18
     },
     {
-      "name": "Roddick Agyeman-Duah",
-      "appearances": 7
+      "name": "Mitchel Swain",
+      "appearances": 18
+    },
+    {
+      "name": "Jan Desai",
+      "appearances": 16
     },
     {
       "name": "Hodje Joaquim",
-      "appearances": 7
+      "appearances": 16
+    },
+    {
+      "name": "Kayden Mandangu-Makangu",
+      "appearances": 15
+    },
+    {
+      "name": "Kai Peters",
+      "appearances": 13
+    },
+    {
+      "name": "Roddick Agyeman-Duah",
+      "appearances": 12
+    },
+    {
+      "name": "Dooho Park",
+      "appearances": 10
+    },
+    {
+      "name": "Mark Ajayi",
+      "appearances": 9
+    },
+    {
+      "name": "Jack Allen",
+      "appearances": 8
+    },
+    {
+      "name": "Youssef Enajar",
+      "appearances": 8
+    },
+    {
+      "name": "Jordon McNally",
+      "appearances": 8
     },
     {
       "name": "Jack Kimber",
@@ -1119,14 +1278,6 @@
     {
       "name": "Ezra Ndukuba",
       "appearances": 6
-    },
-    {
-      "name": "Youssef Enajar",
-      "appearances": 5
-    },
-    {
-      "name": "Jordon McNally",
-      "appearances": 5
     }
   ]
 }

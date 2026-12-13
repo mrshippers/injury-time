@@ -73,18 +73,19 @@ describe("on the real snapshots", () => {
   const live = fromSnapshot(liveSnapshot as Snapshot);
   const old = fromSnapshot(snapshot as Snapshot);
   const asGames = (s: typeof live) => s.results.map((r) => ({ ...r, venue: r.venue as "H" | "A" })) as ReviewGame[];
-  it("the live season: 20 played, league 15 and cups 5, unbeaten at home in the league", () => {
+  it("the live season: 33 played, league 24 and cups 9, two home league defeats", () => {
     const all = asGames(live);
-    expect(all).toHaveLength(20);
-    expect(leagueOnly(all)).toHaveLength(15);
-    expect(cupsOnly(all)).toHaveLength(5);
-    expect(recordOf(cupsOnly(all))).toMatchObject({ played: 5, won: 5, lost: 0 });
+    expect(all).toHaveLength(33);
+    expect(leagueOnly(all)).toHaveLength(24);
+    expect(cupsOnly(all)).toHaveLength(9);
+    // Herts Cup 2 was 2-2 and lost on penalties: the sheet records the draw
+    expect(recordOf(cupsOnly(all))).toMatchObject({ played: 9, won: 7, drawn: 1, lost: 1 });
     const split = venueSplit(leagueOnly(all));
-    expect(split.home.lost).toBe(0);
-    expect(split.away.lost).toBe(4);
+    expect(split.home.lost).toBe(2);
+    expect(split.away.lost).toBe(7);
   });
   it("league points from the sheets equal the league table's points", () => {
-    expect(recordOf(leagueOnly(asGames(live))).points).toBe(27);
+    expect(recordOf(leagueOnly(asGames(live))).points).toBe(39);
     expect(recordOf(leagueOnly(asGames(old))).points).toBe(27);
   });
 });
