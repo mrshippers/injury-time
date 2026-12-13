@@ -32,9 +32,9 @@ describe("opponent model on the real table", () => {
   });
   it("luck compares points to what the goals say, and venue form reads the split", () => {
     const l = luck(row("Belstone"));
-    expect(l.actual).toBe(27);
+    expect(l.actual).toBe(39);
     expect(Math.abs(l.delta)).toBeLessThan(15);
     const v = venueForm(row("Belstone"));
-    expect(v.home).toBeCloseTo(19 / 7, 1);
+    expect(v.home).toBeCloseTo(28 / 12, 1);
   });
 });

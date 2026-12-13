@@ -64,12 +64,12 @@ describe("scorer spellings", () => {
 describe("the live snapshot", () => {
   const live = fromSnapshot(liveSnapshot as Snapshot);
   it("carries the cups, played and still to come", () => {
-    expect(live.results.filter((r) => !/Combined Counties/.test(r.competition)).map((r) => r.competition)).toEqual(["FA Vase 1Q", "FA Vase 2Q", "Herts Cup 1", "CCL Div One Challenge Cup 1", "FA Vase 1"]);
-    expect(live.fixtures.filter((f) => /Vase|Cup/.test(f.competition)).map((f) => f.opponent)).toEqual(["Wisbech Town", "Oxhey Jets"]);
+    expect(live.results.filter((r) => !/Combined Counties/.test(r.competition)).map((r) => r.competition)).toEqual(["FA Vase 1Q", "FA Vase 2Q", "Herts Cup 1", "CCL Div One Challenge Cup 1", "FA Vase 1", "Herts Cup 2", "FA Vase 2", "CCL Div One Challenge Cup 2", "FA Vase 3"]);
+    expect(live.fixtures.filter((f) => /Vase|Cup/.test(f.competition)).map((f) => f.opponent)).toEqual(["Larkfield & New Hythe"]);
   });
   it("is dated by its table, not by the day it was read", () => {
-    expect(live.asOf).toBe("2026-10-10");
-    expect(ourStanding(live.standings)?.played).toBe(15);
+    expect(live.asOf).toBe("2026-12-12");
+    expect(ourStanding(live.standings)?.played).toBe(24);
   });
 });
 

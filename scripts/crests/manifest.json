@@ -160,5 +160,17 @@
     "source": "club-site",
     "url": "http://www.wisbechtownfc.co.uk/ (club_logos/75985)",
     "note": "white background removed by edge flood-fill"
+  },
+  "Colney Heath": {
+    "file": "colney-heath.png",
+    "source": "club-site",
+    "url": "https://www.colneyheathfc.co.uk/ (header logo, App_Themes/ColneyHeathFootballClub/images/logo.jpg)",
+    "note": "Native 120px JPEG, white surround cut with a circular mask; fetched 13 Dec 2026"
+  },
+  "Larkfield & New Hythe": {
+    "file": "larkfield-new-hythe.png",
+    "source": "club-site",
+    "url": "https://www.larkfieldandnewhythefc.co.uk/ (site icon, static.wixstatic.com 59a9be_155d8620…)",
+    "note": "White surround cut with a circular mask; fetched 13 Dec 2026"
   }
 }
