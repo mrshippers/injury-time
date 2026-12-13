@@ -295,6 +295,7 @@ export type NotificationPrefs = {
   training_confirm: boolean
   match_calls: boolean
   notices: boolean
+  result_prompt: boolean
   updated_at: TimestampString
 }
 
@@ -434,7 +435,7 @@ export type Database = {
       }
       notification_prefs: {
         Row: NotificationPrefs
-        Insert: Omit<NotificationPrefs, 'training_reminder' | 'training_confirm' | 'match_calls' | 'notices' | 'updated_at'> & Partial<Pick<NotificationPrefs, 'training_reminder' | 'training_confirm' | 'match_calls' | 'notices' | 'updated_at'>>
+        Insert: Omit<NotificationPrefs, 'training_reminder' | 'training_confirm' | 'match_calls' | 'notices' | 'result_prompt' | 'updated_at'> & Partial<Pick<NotificationPrefs, 'training_reminder' | 'training_confirm' | 'match_calls' | 'notices' | 'result_prompt' | 'updated_at'>>
         Update: Partial<NotificationPrefs>
         Relationships: []
       }

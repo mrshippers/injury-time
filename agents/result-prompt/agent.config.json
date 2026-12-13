@@ -1,0 +1,103 @@
+{
+  "name": "result-prompt",
+  "bucket": "Software",
+  "autonomous": true,
+  "model": {
+    "primary": "sonnet",
+    "fallback": "haiku",
+    "handoff": "haiku"
+  },
+  "harness": {
+    "role": "After a game that has finished with no score in, push the manager and coaches once an evening asking for it, deep-linked to the result form on that game, until three days after the game.",
+    "context_sources": [
+      "supabase://ghkazaxuznltpxfzvxny/fixtures",
+      "supabase://ghkazaxuznltpxfzvxny/results",
+      "supabase://ghkazaxuznltpxfzvxny/clubs"
+    ],
+    "constraints": [
+      "uk english, no em dashes, no emoji",
+      "NEVER prompt Belstone - real club, public data only",
+      "never write a result; no answer means no result, never a guess",
+      "one push per game per evening, tagged result:{date}:{opponent} so the phone replaces rather than stacks",
+      "respect the result_prompt notification setting"
+    ],
+    "done_when": "every finished, unscored game from the last three days has had its push sent to the club's manager and coaches this evening, or there is no such game",
+    "verify_command": "npx vitest run tests/unit/result-prompt.test.ts tests/unit/result-prompt-route.test.ts"
+  },
+  "tools": {
+    "allow": [
+      "supabase"
+    ]
+  },
+  "comms": {
+    "actuation": "web push to manager and coach devices (push_subscriptions), opening /club?game={date}#result-h",
+    "note": "no email and no notice row: the unscored game already shows on the club page, the push is only the tap on the shoulder"
+  },
+  "memory": {
+    "store": "files",
+    "tier": [
+      "session",
+      "long_term"
+    ],
+    "lessons_ledger": "./LESSONS.md",
+    "learning_beats": [
+      "retrieve",
+      "record"
+    ]
+  },
+  "gate": {
+    "confidence_threshold": 0.75,
+    "max_gate_failures": 3
+  },
+  "loop": {
+    "time_cap_seconds": 900,
+    "heartbeat_seconds": 86400,
+    "warm_handover_to": "notifications://kilburn-athletic",
+    "circuit_breaker": {
+      "max_consecutive_tool_failures": 3,
+      "on_trip": "report_degraded"
+    }
+  },
+  "predeploy": {
+    "task_completion": true,
+    "verification_quality": true
+  },
+  "environment": "production",
+  "scope": [
+    "supabase://ghkazaxuznltpxfzvxny/clubs (real clubs: is_demo=false; plus demo_writable=true. never a public-data club like Belstone)",
+    "supabase://ghkazaxuznltpxfzvxny/fixtures (read)",
+    "supabase://ghkazaxuznltpxfzvxny/results (read)",
+    "supabase://ghkazaxuznltpxfzvxny/push_subscriptions (read, prune dead endpoints)"
+  ],
+  "permissions": {
+    "enforced_at": "infrastructure",
+    "capabilities": {
+      "db_read": "clubs, fixtures, results, club_members, notification_prefs, push_subscriptions",
+      "db_write": "push_subscriptions delete (dead endpoints only)",
+      "message_send": false,
+      "mint_child_key": false
+    },
+    "note": "route refuses without CRON_SECRET. service role since 30 Sep 2026 (real clubs are private to anon), so the code is the scope: the club filter above, every read and write keyed to that club id"
+  },
+  "tenancy": {
+    "multi_tenant": true,
+    "isolation": "club_slug",
+    "note": "every real club and every club open to try, each on its own rows; a public-data club is never prompted. pushes reach only that club's own staff"
+  },
+  "audit": {
+    "store": "vercel://runtime-logs (cron response body)",
+    "retain_inbound": true,
+    "retention_days": 30,
+    "note": "the response names each club and the games asked about, which are the inputs that caused the pushes"
+  },
+  "actions": {
+    "idempotency_key": "result:{match_date}:{opponent} (push tag; a rerun the same evening replaces the notification on the device instead of adding one)"
+  },
+  "runtime": {
+    "kind": "vercel_cron",
+    "path": "/api/cron/result-prompt",
+    "schedule": "30 17 * * *",
+    "source": "src/app/api/cron/result-prompt/route.ts",
+    "tests": "tests/unit/result-prompt.test.ts, tests/unit/result-prompt-route.test.ts"
+  }
+}
