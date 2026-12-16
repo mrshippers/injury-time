@@ -3,6 +3,7 @@ import { ClubStop } from "@/components/club/crest";
 import { todayISO } from "@/lib/data";
 import { FeedKeyForm, ResultForm, type Awaiting } from "@/components/club/club-forms";
 import { FeedSquad } from "@/components/club/feed-squad";
+import { ScreenshotImport } from "@/components/club/screenshot-import";
 import { ClubProfileForm, SeasonSetupForm, StaffBooks } from "@/components/club/board-forms";
 import { listMembers, type MemberRow } from "@/lib/club/members";
 import type { ClubStaff } from "@/lib/types";
@@ -26,7 +27,8 @@ export const metadata = { title: "the board - injury time." };
  */
 const feedAllowedFor = (v: Awaited<ReturnType<typeof getViewer>>) => !v.guest && !v.club.is_demo && v.role === "manager";
 
-export default async function ClubPage() {
+export default async function ClubPage({ searchParams }: { searchParams: Promise<{ game?: string }> }) {
+  const { game } = await searchParams;
   const viewer = await getViewer();
   const club = viewer.club;
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
@@ -53,7 +55,10 @@ export default async function ClubPage() {
     supabase.from("results").select("match_date, opponent").eq("club_id", club.id).gte("match_date", since),
   ]);
   const have = new Set((scored ?? []).map((r) => `${r.match_date}|${r.opponent}`));
-  const awaiting = (pastFixtures ?? []).filter((f) => !have.has(`${f.match_date}|${f.opponent}`)).slice(0, 4) as Awaiting[];
+  const unscored = (pastFixtures ?? []).filter((f) => !have.has(`${f.match_date}|${f.opponent}`)) as Awaiting[];
+  // the score prompt opens on its own game (?game=YYYY-MM-DD), so the form starts there
+  const asked = game ? unscored.findIndex((f) => f.match_date === game) : -1;
+  const awaiting = (asked > 0 ? [unscored[asked], ...unscored.filter((_, i) => i !== asked)] : unscored).slice(0, 4);
 
   // the manager's own links out, newest first (0015: RLS shows them to the manager only)
   let invites: InviteRow[] = [];
@@ -127,6 +132,15 @@ export default async function ClubPage() {
         <TrainingSchedule schedule={schedule} allowed={boardAllowed} reason={boardReason} today={today} />
       </section>
 
+      <section aria-labelledby="picture-h" className="mt-10 border-t border-line pt-6">
+        <p className="annot" id="picture-h">{"// the league, from a picture"}</p>
+        <h2 className="mt-2 text-[20px] font-semibold text-ink">Screenshot it, we read it</h2>
+        <p className="mt-2 max-w-[64ch] text-[14px] leading-relaxed text-ink-dim">
+          The fixture list once a season, the table whenever you look at it. From Full-Time, the league site or the group chat. You see what was read before anything is saved.
+        </p>
+        <ScreenshotImport allowed={resultAllowed} reason={resultReason} />
+      </section>
+
       <section aria-labelledby="feed-h" className="mt-10 border-t border-line pt-6">
         <p className="annot" id="feed-h">{"// the league feed"}</p>
         <h2 className="mt-2 text-[20px] font-semibold text-ink">Your club&apos;s own key, not ours</h2>
@@ -196,7 +210,7 @@ export default async function ClubPage() {
                 <span className="num text-ink">
                   {r.goals_for}-{r.goals_against}
                 </span>
-                <span className="num w-16 text-right text-[11px] uppercase tracking-[0.1em] text-ink-faint">{({ manual: "entered", fwp: "feed", snapshot: "copy", seed: "demo" } as Record<string, string>)[r.source] ?? r.source}</span>
+                <span className="num w-16 text-right text-[11px] uppercase tracking-[0.1em] text-ink-faint">{({ manual: "entered", fwp: "feed", snapshot: "copy", seed: "demo", screenshot: "picture" } as Record<string, string>)[r.source] ?? r.source}</span>
               </li>
             ))}
           </ul>

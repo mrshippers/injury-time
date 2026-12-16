@@ -50,7 +50,7 @@ export async function pushEach(clubId: string, items: readonly { userId: string;
   const db = createAdminClient();
   let wanted = items;
   if (pref && items.length) {
-    const { data: rows, error: prefErr } = await db.from("notification_prefs").select("user_id, training_reminder, training_confirm, match_calls, notices").eq("club_id", clubId).in("user_id", items.map((i) => i.userId));
+    const { data: rows, error: prefErr } = await db.from("notification_prefs").select("user_id, training_reminder, training_confirm, match_calls, notices, result_prompt").eq("club_id", clubId).in("user_id", items.map((i) => i.userId));
     if (prefErr) throw prefErr;
     const keep = new Set(whoWants(items.map((i) => i.userId), rows ?? [], pref));
     wanted = items.filter((i) => keep.has(i.userId));

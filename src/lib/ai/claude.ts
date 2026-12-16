@@ -21,6 +21,8 @@ export async function askStructured<S extends z.ZodType>(opts: {
   schema: S;
   effort?: "low" | "medium" | "high";
   maxTokens?: number;
+  /** pictures to read alongside the words, e.g. a screenshot of a league table */
+  images?: { mediaType: "image/png" | "image/jpeg" | "image/webp" | "image/gif"; data: string }[];
 }): Promise<AiResult<z.infer<S>>> {
   if (!aiConfigured()) return { ok: false, error: "the analyst isn't switched on here yet" };
   const client = new Anthropic();
@@ -32,7 +34,17 @@ export async function askStructured<S extends z.ZodType>(opts: {
       fallbacks: "default",
       system: [{ type: "text", text: opts.system, cache_control: { type: "ephemeral" } }],
       output_config: { effort: opts.effort ?? "medium", format: betaZodOutputFormat(opts.schema) },
-      messages: [{ role: "user", content: opts.user }],
+      messages: [
+        {
+          role: "user",
+          content: opts.images?.length
+            ? [
+                ...opts.images.map((img) => ({ type: "image" as const, source: { type: "base64" as const, media_type: img.mediaType, data: img.data } })),
+                { type: "text" as const, text: opts.user },
+              ]
+            : opts.user,
+        },
+      ],
     });
     if (response.stop_reason === "refusal") return { ok: false, error: "the analyst wouldn't write that one" };
     const out = response.parsed_output as z.infer<S> | null;
