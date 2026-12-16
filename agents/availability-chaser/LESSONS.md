@@ -1,4 +1,5 @@
 # availability-chaser lessons
+<!-- covers: agents/availability-chaser -->
 
 Read before a pass (retrieve). Append after a verified outcome (record), failures first.
 
