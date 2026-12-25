@@ -4,8 +4,8 @@ import { PREF_DEFAULTS, PREF_KEYS, withDefaults, whoWants } from "@/lib/push/pre
 
 describe("notification preferences", () => {
   it("defaults: reminders off, everything else on", () => {
-    expect(PREF_DEFAULTS).toEqual({ training_reminder: false, training_confirm: true, match_calls: true, notices: true });
-    expect(PREF_KEYS).toHaveLength(4);
+    expect(PREF_DEFAULTS).toEqual({ training_reminder: false, training_confirm: true, match_calls: true, notices: true, result_prompt: true });
+    expect(PREF_KEYS).toHaveLength(5);
   });
   it("fills what a row leaves out", () => {
     expect(withDefaults(null)).toEqual(PREF_DEFAULTS);
